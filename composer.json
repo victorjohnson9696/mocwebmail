@@ -1,0 +1,14 @@
+{
+  "name": "company/webmail",
+  "description": "Professional company webmail system",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "phpmailer/phpmailer": "^6.9"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}
